@@ -1,0 +1,14 @@
+# Fichiers binaires volumineux
+*.pgm
+
+# Fichiers de compilation
+*.o
+*.exe
+a.out
+
+# Makefile
+Makefile
+
+# IDE
+.vscode/
+.idea/
